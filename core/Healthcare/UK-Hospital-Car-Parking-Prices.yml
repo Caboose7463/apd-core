@@ -1,0 +1,32 @@
+title: UK Hospital Car Parking Prices
+homepage: https://visitinghospitals.com/data
+category: Healthcare
+description: Visitor car parking prices and free parking rules at UK hospitals (England, Scotland, Wales and Northern Ireland), one row per hospital. Columns cover the hospital, trust, town and postcode, the price for 1, 2, 4 and 24 hour stays in GBP, and free parking rules, with the source link and date each row was checked against the hospital or trust's own published page. Blank where the trust's list does not cover a stay; 0.00 where parking is free. Rechecked monthly. CSV.
+version: 1.0
+keywords: nhs, hospitals, car parking, parking charges, hospital parking, patients, visitors, uk, health
+image:
+temporal: 2026
+spatial: United Kingdom
+access_level: public
+copyrights: Visiting Hospitals
+accrual_periodicity: monthly
+specification:
+data_quality: false
+data_dictionary: https://visitinghospitals.com/data
+language: en
+license: CC-BY-4.0
+publisher:
+  - name: Visiting Hospitals
+    web: https://visitinghospitals.com
+organization:
+  - name: Visiting Hospitals
+    web: https://visitinghospitals.com
+issued_time: 2026.12
+sources:
+  - name: CSV download
+    access_url: https://visitinghospitals.com/data/uk-hospital-parking-prices.csv
+  - name: GitHub repository
+    access_url: https://github.com/Caboose7463/uk-hospital-parking-prices
+references:
+  - title: UK hospital parking prices open dataset
+    reference: https://visitinghospitals.com/data
